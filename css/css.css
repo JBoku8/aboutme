@@ -83,4 +83,75 @@ footer {
     background-color: #4FC3F7;
     height: 40vh;
     width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-content {
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 1px rgba(0, 0, 85,.7);
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 1.2vw;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    body {
+        font-size: 3vw;
+    }
+
+    .header-section {
+        width: 85vw;
+        padding: 40px 0 0 0;
+    }
+
+    .about-me p {
+        font-size: 2.5vw;
+    }
+
+    .avatar {
+        width: 120px;
+        height: 120px;
+    }
+
+    .socials ul li {
+        margin-left: 1em;
+    }
+
+    .socials ul a {
+        font-size: 5vw;
+    }
+
+    .footer-content p {
+        font-size: 2.5vw;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 4vw;
+    }
+
+    .header-section {
+        width: 90vw;
+        padding: 30px 0 0 0;
+    }
+
+    .about-me p {
+        font-size: 3.5vw;
+    }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .footer-content p {
+        font-size: 3.5vw;
+    }
 }
